@@ -1,4 +1,4 @@
-<!-- ===================== HERO ===================== -->
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0b1d3a,100:0e7490&height=230&section=header&text=Joseph%20Vinson%20Samuel%20M&fontSize=42&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack%20Developer&descSize=17&descColor=67e8f9&descAlignY=62" alt="Joseph Vinson Samuel M - Full Stack Developer | MERN Stack Developer" width="100%" />
