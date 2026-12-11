@@ -27,7 +27,7 @@
 <br/>
 
 ![GitHub Snake](https://raw.githubusercontent.com/vinson1906/vinson1906/refs/heads/output/github-snake-dark.svg)
-
+<!-- ===================== ABOUT ===================== -->
 ## `> about_me`
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,100:8b5cf6&height=2&section=header" width="100%" alt="" />
